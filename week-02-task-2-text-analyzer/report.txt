@@ -1,0 +1,25 @@
+===== TEXT ANALYZER REPORT =====
+Total Characters: 163949
+Total Words: 29569
+Total Sentences: 1879
+Total Paragraphs: 872
+
+===== TOP 10 FREQUENT WORDS =====
+she: 532
+said: 457
+alice: 383
+you: 370
+i: 266
+her: 247
+at: 218
+all: 185
+had: 177
+this: 171
+
+===== WORD LENGTH ANALYSIS =====
+Longest Word: “important—unimportant—unimportant—important—”
+Average Word Length: 4.96
+
+===== WORD SEARCH RESULT =====
+Search Word: python analyzer.py
+Total Occurrences: 0
