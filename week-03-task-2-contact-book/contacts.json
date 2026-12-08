@@ -1,0 +1,105 @@
+[
+  {
+    "name": "Ali Hassan",
+    "phone": "03001234567",
+    "email": "ali@example.com",
+    "city": "Lahore",
+    "tags": [
+      "Friend",
+      "Personal"
+    ]
+  },
+  {
+    "name": "Sara Ahmed",
+    "phone": "03011234567",
+    "email": "sara@example.com",
+    "city": "Karachi",
+    "tags": [
+      "Work"
+    ]
+  },
+  {
+    "name": "Usman Khan",
+    "phone": "03021234567",
+    "email": "usman@example.com",
+    "city": "Islamabad",
+    "tags": [
+      "Family"
+    ]
+  },
+  {
+    "name": "Ayesha Malik",
+    "phone": "03031234567",
+    "email": "ayesha@example.com",
+    "city": "Lahore",
+    "tags": [
+      "Friend"
+    ]
+  },
+  {
+    "name": "Hamza Ali",
+    "phone": "03041234567",
+    "email": "hamza@example.com",
+    "city": "Multan",
+    "tags": [
+      "Work",
+      "Business"
+    ]
+  },
+  {
+    "name": "Fatima Noor",
+    "phone": "03051234567",
+    "email": "fatima@example.com",
+    "city": "Faisalabad",
+    "tags": [
+      "Family"
+    ]
+  },
+  {
+    "name": "Bilal Ahmed",
+    "phone": "03061234567",
+    "email": "bilal@example.com",
+    "city": "Rawalpindi",
+    "tags": [
+      "Friend"
+    ]
+  },
+  {
+    "name": "Hira Shah",
+    "phone": "03071234567",
+    "email": "hira@example.com",
+    "city": "Peshawar",
+    "tags": [
+      "Work"
+    ]
+  },
+  {
+    "name": "Zain Abbas",
+    "phone": "03081234567",
+    "email": "zain@example.com",
+    "city": "Quetta",
+    "tags": [
+      "Personal"
+    ]
+  },
+  {
+    "name": "Maham Raza",
+    "phone": "03091234567",
+    "email": "maham@example.com",
+    "city": "Sialkot",
+    "tags": [
+      "Friend",
+      "Family"
+    ]
+  },
+  {
+    "name": "Ayra Ahsan",
+    "phone": "03101234567",
+    "email": "testuser@example.com",
+    "city": "lahore",
+    "tags": [
+      "Work",
+      "Test"
+    ]
+  }
+]
